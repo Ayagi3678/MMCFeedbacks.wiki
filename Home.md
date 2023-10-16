@@ -4,7 +4,7 @@
   - Audio Volume
   - Sound Play
 
-**- Camera **
+**- Camera**
   - Camera FOV
   - Cinemachine Impulse
   - Virtual Camera FOV
