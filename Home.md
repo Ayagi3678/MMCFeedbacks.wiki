@@ -1,4 +1,4 @@
-# Feedbackの種類
+# Feedback一覧
 - Audio
   - Audio Pitch
   - Audio Volume
